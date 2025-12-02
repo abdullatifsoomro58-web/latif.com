@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHA Islamabad Realtors - Premium Real Estate in Islamabad</title>
+    <meta name="description" content="Discover luxury properties in DHA Islamabad with DHA Islamabad Realtors. Your trusted partner for buying, selling, and renting homes.">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; color: #333; background-color: #f4f4f4; }
+        header { background-color: #2c3e50; color: white; padding: 20px; text-align: center; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        nav { background-color: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 1200px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .hero { text-align: center; margin-bottom: 30px; }
+        .hero img { width: 100%; max-height: 400px; object-fit: cover; border-radius: 8px; }
+        .properties { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .property { flex: 1 1 300px; background: #ecf0f1; padding: 15px; border-radius: 8px; text-align: center; }
+        .property img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+        footer { background-color: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 20px; }
+        footer a { color: #3498db; text-decoration: none; }
+        @media (max-width: 768px) { .properties { flex-direction: column; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DHA Islamabad Realtors</h1>
+        <p>Your Premier Real Estate Partner in DHA Islamabad</p>
+    </header>
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#properties">Properties</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    
+    <div class="container">
+        <section class="hero">
+            <h2>Welcome to DHA Islamabad</h2>
+            <p>Explore luxury homes and plots in one of Islamabad's most sought-after neighborhoods. Based at coordinates 33.6173228, 72.9856655.</p>
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="DHA Islamabad Real Estate">
+        </section>
+        
+        <section id="about">
+            <h2>About DHA Islamabad Realtors</h2>
+            <p>We specialize in buying, selling, and renting properties in DHA Islamabad. With years of experience, we ensure top-notch service and the best deals. Our team is dedicated to helping you find your dream home.</p>
+        </section>
+        
+        <section id="properties">
+            <h2>Featured Properties</h2>
+            <div class="properties">
+                <div class="property">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Luxury Villa in DHA">
+                    <h3>Luxury Villa</h3>
+                    <p>Spacious 5-bedroom villa with modern amenities. Price: PKR 50 million.</p>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+                <div class="property">
+                    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Residential Plot in DHA">
+                    <h3>Residential Plot</h3>
+                    <p>Prime 1-kanal plot in DHA Phase 1. Ideal for construction. Price: PKR 20 million.</p>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+                <div class="property">
+                    <img src="https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Apartment in DHA">
+                    <h3>Modern Apartment</h3>
+                    <p>3-bedroom apartment with city views. Price: PKR 15 million.</p>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Ready to find your perfect property? Reach out today!</p>
+            <p><i class="fas fa-map-marker-alt"></i> DHA Islamabad, Pakistan (Coords: 33.6173228, 72.9856655)</p>
+            <p><i class="fas fa-phone"></i> +92-123-4567890</p>
+            <p><i class="fas fa-envelope"></i> info@dha-islamabad-realtors.com</p>
+            <p>Follow us: <a href="#"><i class="fab fa-facebook"></i></a> <a href="#"><i class="fab fa-instagram"></i></a></p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 DHA Islamabad Realtors. All rights reserved. | <a href="#">Privacy Policy</a></p>
+    </footer>
+    
+    <script>
+        // Simple image slider for hero (optional enhancement)
+        let images = [
+            'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+            'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'
+        ];
+        let currentIndex = 0;
+        setInterval(() => {
+            currentIndex = (currentIndex + 1) % images.length;
+            document.querySelector('.hero img').src = images[currentIndex];
+        }, 5000);
+    </script>
+</body>
+</html>
